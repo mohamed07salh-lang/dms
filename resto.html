@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resto Click POS v1.0.4 — نظام المطاعم والمقاهي والفاست فود | DMS Suite</title>
+  <meta name="description" content="Resto Click POS v1.0.4 من DMS Suite — النظام الجزائري المتكامل للمطاعم، المقاهي والفاست فود 100% أوفلاين على LAN: كاشير لمسي، خريطة طاولات، شاشة مطبخ KDS، قائمة QR، تطبيق نادل وسائق، وصفات ومخزون FEFO ورواتب. 22 000 DA مدى الحياة أو تقسيط 12 000 DA × 2." />
+  <link rel="canonical" href="https://mohamed07salh-lang.github.io/dms/resto.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Resto Click POS v1.0.4 — Restaurants, Cafés &amp; Fast-Food | DMS Suite" />
+  <meta property="og:description" content="22 000 DA مدى الحياة (أو تقسيط 12 000 DA × 2) • 8 شاشات لحظية WebSocket • شاشة مطبخ KDS + قائمة QR + نادل وسائق مجاناً على LAN." />
+  <meta property="og:image" content="https://mohamed07salh-lang.github.io/dms/assets/og-resto.jpg" />
+  <meta name="theme-color" content="#d97706" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var th = p.get("theme") || localStorage.getItem("dms_theme");
+        var lg = p.get("lang") || localStorage.getItem("dms_lang");
+        if (th === "dark") document.documentElement.setAttribute("data-theme", "dark");
+        if (lg === "fr") { document.documentElement.lang = "fr"; document.documentElement.dir = "ltr"; }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="dms-v3.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Resto Click POS v1.0.4",
+    "operatingSystem": "Windows 10, Windows 11",
+    "applicationCategory": "BusinessApplication",
+    "offers": { "@type": "Offer", "price": "22000", "priceCurrency": "DZD" }
+  }
+  </script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand" aria-label="DMS Suite">
+        <img src="assets/brand-logo.png" alt="DMS Suite" width="40" height="40" />
+        <div>
+          <div class="brand-name">DMS <span>Suite</span></div>
+          <div class="brand-tag" data-i18n="brand_tag">أنظمة الأعمال الجزائرية • 100% أوفلاين</div>
+        </div>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" data-ar="الرئيسية" data-fr="Accueil">الرئيسية</a></li>
+        <li><a href="clickcash.html"><span class="nav-dot" style="background:#059669"></span>Click Cash</a></li>
+        <li><a href="resto.html" class="active-resto"><span class="nav-dot" style="background:#d97706"></span>Resto Click</a></li>
+        <li><a href="stockpro.html"><span class="nav-dot" style="background:#c59b3b"></span>StockPro</a></li>
+        <li><a href="bfprint.html"><span class="nav-dot" style="background:#0e3d31"></span>BF Print PRO</a></li>
+        <li><a href="#gallery" data-ar="الشاشات" data-fr="Captures">الشاشات</a></li>
+        <li><a href="#pricing" data-ar="الأسعار" data-fr="Tarifs">الأسعار</a></li>
+        <li><a href="#downloads" data-ar="التحميل" data-fr="Télécharger">التحميل</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle theme"></button>
+        <button type="button" class="icon-btn" id="langToggle" aria-label="Switch language">
+          <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>FR</span>
+        </button>
+        <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.4/Resto-Click-POS-Setup-1.0.4.exe" class="btn btn-resto btn-sm nav-cta-btn" data-i18n="nav_cta">تحميل</a>
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Menu">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-wrap hero-resto">
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-pulse" style="background:#d97706;"></span>
+            <span data-ar="المطاعم، المقاهي والفاست فود • الإصدار v1.0.4 • ثنائي اللغة AR/FR" data-fr="Restaurants, Cafés &amp; Fast-Food • v1.0.4 • Bilingue AR/FR">المطاعم، المقاهي والفاست فود • الإصدار v1.0.4 • ثنائي اللغة AR/FR</span>
+          </div>
+          <h1 class="hero-h1">
+            <span data-ar="حاسوب واحد يربط كل شاشات" data-fr="Un seul PC connecte toute la salle,">حاسوب واحد يربط كل شاشات</span><br />
+            <span class="grad-text" data-ar="الصالة والمطبخ والـ QR مجاناً" data-fr="la cuisine KDS &amp; le menu QR">الصالة والمطبخ والـ QR مجاناً</span>
+          </h1>
+          <p class="hero-lead" data-ar="منظومة Resto Click POS v1.0.4 تربط 8 شاشات لحظياً عبر WebSocket بدون إنترنت: الكاشير اللمسي، شاشة المطبخ KDS، النادل، السائق، خريطة الطاولات، ومنيو QR للزبون — مع خصم تلقائي للمخزون حسب الوصفات." data-fr="Resto Click POS v1.0.4 synchronise 8 écrans en temps réel WebSocket hors-ligne : caisse tactile, KDS cuisine, serveur, livreur, plan de salle et menu QR client avec stock automatique par recettes.">
+            منظومة Resto Click POS v1.0.4 تربط 8 شاشات لحظياً عبر WebSocket بدون إنترنت: الكاشير اللمسي، شاشة المطبخ KDS، النادل، السائق، خريطة الطاولات، ومنيو QR للزبون — مع خصم تلقائي للمخزون حسب الوصفات.
+          </p>
+          <div class="hero-cta-row">
+            <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.4/Resto-Click-POS-Setup-1.0.4.exe" class="btn btn-resto btn-lg">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              <span data-ar="تحميل" data-fr="Télécharger">تحميل</span> <span class="ltr">Resto Click v1.0.4 (88.61 MB)</span>
+            </a>
+            <a href="#pricing" class="btn btn-gold btn-lg"><span data-ar="عرض الأسعار" data-fr="Tarifs">عرض الأسعار</span> <span class="ltr">(22 000 DA)</span></a>
+            <a href="#" data-wa-link data-wa-text="مرحباً DMS Suite، أريد تجربة Resto Click POS v1.0.4 لمطعمي" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">WhatsApp</a>
+          </div>
+          <div style="margin-top:16px;font-size:0.8rem;color:var(--muted);font-weight:700;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;align-items:center;">
+            <span class="ltr" style="padding:3px 10px;border-radius:999px;background:var(--surface-solid);border:1px solid var(--border);">8 Écrans WebSocket</span>
+            <span class="ltr" style="padding:3px 10px;border-radius:999px;background:var(--surface-solid);border:1px solid var(--border);">KDS + QR + Livreur</span>
+            <span class="ltr" style="padding:3px 10px;border-radius:999px;background:var(--surface-solid);border:1px solid var(--border);">Essai 15j / 50 cmd</span>
+          </div>
+        </div>
+
+        <div class="app-window" style="max-width:1040px;margin:40px auto 0;">
+          <div class="window-bar">
+            <div class="win-dots"><span></span><span></span><span></span></div>
+            <div class="win-title">Resto Click POS v1.0.4 — KDS + QR Live (AR / FR)</div>
+            <div style="width:40px"></div>
+          </div>
+          <img class="window-img" src="assets/resto-pos-dark-ar.jpg" data-src-ar="assets/resto-pos-dark-ar.jpg" data-src-fr="assets/resto-pos-dark-fr.jpg" alt="Resto Click POS v1.0.4" data-zoom />
+        </div>
+      </div>
+    </section>
+
+    <div class="metrics-strip">
+      <div class="container metrics-grid">
+        <div><div class="metric-val ltr">22 000 DA</div><div class="metric-lbl" data-ar="عرض الإطلاق مدى الحياة" data-fr="Offre lancement à vie">عرض الإطلاق مدى الحياة</div></div>
+        <div><div class="metric-val">8</div><div class="metric-lbl" data-ar="شاشات متصلة لحظياً (LAN)" data-fr="Écrans temps réel LAN">شاشات متصلة لحظياً (LAN)</div></div>
+        <div><div class="metric-val ltr">12 000 × 2</div><div class="metric-lbl" data-ar="تقسيط آمن لباقة PRO" data-fr="Paiement 2× sans blocage">تقسيط آمن لباقة PRO</div></div>
+        <div><div class="metric-val">Ed25519</div><div class="metric-lbl" data-ar="تراخيص موقّعة + DPAPI" data-fr="Licences signées + DPAPI">تراخيص موقّعة + DPAPI</div></div>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="sec-kicker" data-ar="قوة Resto Click POS v1.0.4" data-fr="Nouveautés v1.0.4 — Temps réel absolu">قوة Resto Click POS v1.0.4</div>
+          <h2 class="sec-title" data-ar="كل ما يحتاجه مطعمك أو مقهاك في نظام واحد" data-fr="Tout votre restaurant piloté sans latence">كل ما يحتاجه مطعمك أو مقهاك في نظام واحد</h2>
+        </div>
+
+        <div class="changelog-grid reveal">
+          <article class="changelog-card">
+            <span class="changelog-badge" style="color:var(--resto);">WebSocket • 8 Écrans</span>
+            <h3 data-ar="محرك لحظي بدون انقطاع عبر 8 شاشات" data-fr="Synchro temps réel zéro perte (8 écrans)">محرك لحظي بدون انقطاع عبر 8 شاشات</h3>
+            <p data-ar="كاشير، KDS مطبخ، نادل، سائق، شاشة انتظار الطلبات، طاولات، مناوبات، ومخزون متزامنة لحظياً عبر Wi-Fi المحلي." data-fr="POS, KDS, serveur, livreur, retrait, tables, shifts et inventaire connectés instantanément sur LAN.">تزامن فوري للطلبات والمطبخ والطاولات والسائقين بدون إنترنت.</p>
+          </article>
+          <article class="changelog-card">
+            <span class="changelog-badge" style="color:var(--resto);">QR Menu • Tracking</span>
+            <h3 data-ar="منيو QR وتتبّع حي للطلبية" data-fr="Menu QR sombre &amp; suivi en direct">منيو QR وتتبّع حي للطلبية</h3>
+            <p data-ar="يمسح الزبون رمز QR من الطاولة لتصفح المنيو بالعربية/الفرنسية وتتبع حالة طلبه مباشرة بدون تطبيق." data-fr="Le client scanne le QR sur table pour consulter le menu et suivre la préparation en direct.">قائمة رقمية عربية/فرنسية وتتبّع حالة الطلب مباشرةً.</p>
+          </article>
+          <article class="changelog-card">
+            <span class="changelog-badge" style="color:var(--resto);">KDS • Audio Chime</span>
+            <h3 data-ar="شاشة مطبخ KDS وتنبيهات صوتية" data-fr="KDS cuisine avec alertes sonores">شاشة مطبخ KDS وتنبيهات صوتية</h3>
+            <p data-ar="إشعار فوري وجرس صوتي عند وصول أول طلبية، مع ألوان الأولوية وربط سريع برمز QR للنادل والسائق." data-fr="Carillon dès le 1er ticket, codes couleurs d’attente et appairage QR rapide serveur/livreur.">إشعارات صوتية للمطبخ وربط سريع لهاتف النادل والسائق.</p>
+          </article>
+          <article class="changelog-card">
+            <span class="changelog-badge" style="color:var(--resto);">Recettes • FEFO</span>
+            <h3 data-ar="مخزون ذكي يخصم تلقائياً بالوصفة" data-fr="Stock automatique par fiches recettes">مخزون ذكي يخصم تلقائياً بالوصفة</h3>
+            <p data-ar="عند بيع أي طبق أو مشروب تُخصم المكونات الأولية تلقائياً حسب الوصفة مع تتبع تواريخ الصلاحية FEFO." data-fr="Chaque plat vendu déduit automatiquement ses ingrédients selon la recette et alerte FEFO.">خصم تلقائي للمكونات عند كل عملية بيع وتنبيه النقص.</p>
+          </article>
+          <article class="changelog-card">
+            <span class="changelog-badge" style="color:var(--resto);">RH • Shifts</span>
+            <h3 data-ar="جدول الدوام والرواتب والسلف" data-fr="Présences, shifts, avances &amp; paie">جدول الدوام والرواتب والسلف</h3>
+            <p data-ar="متابعة حضور الطاقم، السلف اليومية، إغلاق الصندوق (Z-Report)، وتقارير صافي الربح أسرع بـ 2.2×." data-fr="Suivi personnel, acomptes, clôture shifts et rapports bénéfice net 2,2× plus rapides.">متابعة الطاقم والمناوبات وصافي الأرباح بسرعة عالية.</p>
+          </article>
+          <article class="changelog-card">
+            <span class="changelog-badge" style="color:var(--resto);">3.7× Faster KDS</span>
+            <h3 data-ar="أداء سريع حتى مع +3 000 طلب" data-fr="KDS 3,7× plus rapide sous charge">أداء سريع حتى مع +3 000 طلب</h3>
+            <p data-ar="أداء مُثبَت تحت ضغط أوقات الذروة في المطاعم المزدحمة، مع دعم الطابعات الحرارية 80mm بالعربية والفرنسية." data-fr="Optimisé pour les heures de pointe (+3 000 commandes) avec tickets thermiques 80mm AR/FR.">ثبات في أوقات الذروة ودعم طابعات 80mm بالعربية والفرنسية.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="gallery">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="sec-kicker" data-ar="جولة داخل Resto Click POS v1.0.4" data-fr="Aperçu réel Resto Click POS v1.0.4">جولة داخل Resto Click POS v1.0.4</div>
+          <h2 class="sec-title" data-ar="7 شاشات حقيقية من الصالة إلى المطبخ" data-fr="7 écrans authentiques, salle &amp; cuisine">7 شاشات حقيقية من الصالة إلى المطبخ</h2>
+          <p class="sec-sub" data-ar="انقر على أي صورة لتكبيرها بدقة كاملة." data-fr="Cliquez sur une capture pour zoomer.">انقر على أي صورة لتكبيرها بدقة كاملة.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-card reveal" data-zoom><img src="assets/resto-pos-dark-ar.jpg" alt="Resto POS Dark AR" loading="lazy" /><figcaption class="gallery-cap"><strong data-ar="الكاشير الليلي (عربي)" data-fr="Caisse Dark (AR)">الكاشير الليلي (عربي)</strong><span data-ar="لمسي وسريع لوقت الذروة" data-fr="Tactile pour le rush">لمسي وسريع لوقت الذروة</span></figcaption></figure>
+          <figure class="gallery-card reveal" data-zoom><img src="assets/resto-pos-light-ar.jpg" alt="Resto POS Light AR" loading="lazy" /><figcaption class="gallery-cap"><strong data-ar="الكاشير النهاري (عربي)" data-fr="Caisse Claire (AR)">الكاشير النهاري (عربي)</strong><span data-ar="واضح للمقاهي والصباح" data-fr="Clair pour les cafés">واضح للمقاهي والصباح</span></figcaption></figure>
+          <figure class="gallery-card reveal" data-zoom><img src="assets/resto-pos-dark-fr.jpg" alt="Resto POS Dark FR" loading="lazy" /><figcaption class="gallery-cap"><strong data-ar="الكاشير (فرنسي LTR)" data-fr="Caisse (FR LTR)">الكاشير (فرنسي LTR)</strong><span data-ar="تحويل فوري للغة" data-fr="Bascule instantanée">تحويل فوري للغة</span></figcaption></figure>
+          <figure class="gallery-card reveal" data-zoom><img src="assets/resto-kds-ar.jpg" alt="KDS Kitchen" loading="lazy" /><figcaption class="gallery-cap"><strong data-ar="شاشة المطبخ KDS" data-fr="Écran cuisine KDS">شاشة المطبخ KDS</strong><span data-ar="تذاكر لحظية وتنبيه صوتي" data-fr="Tickets live &amp; carillon">تذاكر لحظية وتنبيه صوتي</span></figcaption></figure>
+          <figure class="gallery-card reveal" data-zoom><img src="assets/resto-tables-ar.jpg" alt="Tables Map" loading="lazy" /><figcaption class="gallery-cap"><strong data-ar="خريطة الطاولات" data-fr="Plan de salle">خريطة الطاولات</strong><span data-ar="حالة كل طاولة مباشرةً" data-fr="Statut temps réel">حالة كل طاولة مباشرةً</span></figcaption></figure>
+          <figure class="gallery-card reveal" data-zoom><img src="assets/resto-qr-ar.jpg" alt="QR Menu" loading="lazy" /><figcaption class="gallery-cap"><strong data-ar="قائمة QR للزبون" data-fr="Menu QR client">قائمة QR للزبون</strong><span data-ar="تصفح وتتبع على الهاتف" data-fr="Suivi mobile direct">تصفح وتتبع على الهاتف</span></figcaption></figure>
+          <figure class="gallery-card reveal" data-zoom><img src="assets/resto-reports-ar.jpg" alt="Reports" loading="lazy" /><figcaption class="gallery-cap"><strong data-ar="التقارير والأرباح" data-fr="Rapports &amp; bénéfices">التقارير والأرباح</strong><span data-ar="مبيعات، مصاريف وصافي الربح" data-fr="Ventes, charges &amp; net">مبيعات، مصاريف وصافي الربح</span></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="sec-kicker" data-ar="اختر الباقة الأنسب لمطعمك" data-fr="Choisissez votre formule">اختر الباقة الأنسب لمطعمك</div>
+          <h2 class="sec-title" data-ar="مرونة كاملة — سنوية، دائمة، أو بالتقسيط الآمن" data-fr="Annuelle, à vie ou en 2× sans blocage">مرونة كاملة — سنوية، دائمة، أو بالتقسيط الآمن</h2>
+        </div>
+
+        <div class="pricing-grid reveal" style="--card-accent:#d97706;">
+          <div class="price-card">
+            <span class="price-tag" data-ar="مرنة" data-fr="Flexible">مرنة</span>
+            <h3 data-ar="الباقة السنوية (Flexible)" data-fr="Formule Annuelle">الباقة السنوية (Flexible)</h3>
+            <div class="price-amount"><span class="price-num">15 000 DA</span></div>
+            <div class="price-sub" data-ar="سنوياً (أو 1 800 DA شهرياً) • مفتاح مؤقت RC1T" data-fr="Par an (ou 1 800 DA / mois) • Clé RC1T">سنوياً (أو 1 800 DA شهرياً) • مفتاح مؤقت RC1T</div>
+            <ul class="price-list">
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="جميع الميزات الـ 8 متضمنة بالكامل" data-fr="Les 8 écrans temps réel inclus">جميع الميزات الـ 8 متضمنة بالكامل</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="مناسبة لتجربة النظام بميزانية منخفضة" data-fr="Idéale pour démarrer à petit budget">مناسبة لتجربة النظام بميزانية منخفضة</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="إمكانية الترقية للمفتاح الدائم لاحقاً" data-fr="Évolutive vers licence à vie RC1E">إمكانية الترقية للمفتاح الدائم لاحقاً</span></li>
+            </ul>
+            <a href="#" data-wa-link data-wa-text="مرحباً DMS، أريد باقة Resto Click السنوية (15 000 DA / سنة أو 1 800 DA / شهر)" target="_blank" rel="noopener" class="btn btn-ghost" data-ar="اطلب الباقة السنوية" data-fr="Commander l’annuelle">اطلب الباقة السنوية</a>
+          </div>
+
+          <div class="price-card featured">
+            <span class="price-tag" data-ar="عرض الإطلاق — الأكثر مبيعاً" data-fr="Offre lancement">عرض الإطلاق — الأكثر مبيعاً</span>
+            <h3 data-ar="باقة المطعم الكاملة (PRO)" data-fr="Resto Click PRO À Vie">باقة المطعم الكاملة (PRO)</h3>
+            <div class="price-amount">
+              <span class="price-num">22 000 DA</span>
+              <span class="price-old">25 000 DA</span>
+            </div>
+            <div class="price-sub" data-ar="دفعة واحدة مدى الحياة • مفتاح دائم RC1E (بدون اشتراك)" data-fr="Paiement unique à vie • Clé permanente RC1E">دفعة واحدة مدى الحياة • مفتاح دائم RC1E (بدون اشتراك)</div>
+            <ul class="price-list">
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="KDS مطبخ + منيو QR + نادل وسائق مجاناً على LAN" data-fr="KDS + Menu QR + Serveur/Livreur offerts LAN">KDS مطبخ + منيو QR + نادل وسائق مجاناً على LAN</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="مخزون بالوصفات FEFO + حضور ورواتب الطاقم" data-fr="Stock recettes FEFO + présences &amp; paie">مخزون بالوصفات FEFO + حضور ورواتب الطاقم</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="دعم فني وتحديثات عبر 58 ولاية" data-fr="Support &amp; déploiement 58 wilayas">دعم فني وتحديثات عبر 58 ولاية</span></li>
+            </ul>
+            <a href="#" data-wa-link data-wa-text="مرحباً DMS، أريد باقة Resto Click PRO مدى الحياة (22 000 DA)" target="_blank" rel="noopener" class="btn btn-resto" data-ar="اطلب باقة PRO الآن" data-fr="Commander PRO">اطلب باقة PRO الآن</a>
+          </div>
+
+          <div class="price-card">
+            <span class="price-tag" data-ar="متعدد الفروع" data-fr="Multi-branches">متعدد الفروع</span>
+            <h3 data-ar="باقة الفروع (Enterprise)" data-fr="Pack Enterprise">باقة الفروع (Enterprise)</h3>
+            <div class="price-amount"><span class="price-num">42 000 DA</span></div>
+            <div class="price-sub" data-ar="رخصتان دائمتان لفرعين (+ 8 000 DA لكل فرع إضافي)" data-fr="2 licences RC1E permanentes (+ 8 000 DA / branche)">رخصتان دائمتان لفرعين (+ 8 000 DA لكل فرع إضافي)</div>
+            <ul class="price-list">
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="رخصتان دائمتان RC1E + 8 000 DA فقط لكل فرع إضافي" data-fr="2 licences RC1E + 8 000 DA par branche en plus">رخصتان دائمتان RC1E + 8 000 DA فقط لكل فرع إضافي</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="تثبيت كامل وتدريب الطاقم عن بُعد أو حضورياً" data-fr="Installation &amp; formation équipe incluses">تثبيت كامل وتدريب الطاقم عن بُعد أو حضورياً</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="إعداد طابعات المطبخ والكاشير وخريطة الطاولات" data-fr="Configuration imprimantes cuisine &amp; plan de salle">إعداد طابعات المطبخ والكاشير وخريطة الطاولات</span></li>
+            </ul>
+            <a href="#" data-wa-link data-wa-text="مرحباً DMS، أريد باقة Resto Click Enterprise للفروع (42 000 DA)" target="_blank" rel="noopener" class="btn btn-ghost" data-ar="اطلب باقة الفروع" data-fr="Commander Enterprise">اطلب باقة الفروع</a>
+          </div>
+        </div>
+
+        <div class="callout-banner reveal" style="--card-accent:#d97706;">
+          <div>
+            <strong data-ar="خيار التقسيط الآمن لباقة PRO: 12 000 DA × 2" data-fr="Facilités de paiement PRO : 12 000 DA × 2">خيار التقسيط الآمن لباقة PRO: 12 000 DA × 2</strong>
+            <p data-ar="ادفع 12 000 DA الآن واستلم مفتاح RC1T لمدة 30 يوماً لتشغيل مطعمك فوراً، وعند دفع 12 000 DA المتبقية تستلم المفتاح الدائم RC1E مدى الحياة دون أي توقف." data-fr="Versez 12 000 DA aujourd’hui (clé RC1T 30j) puis 12 000 DA pour obtenir la clé permanente RC1E sans perte de données.">ادفع 12 000 DA الآن (RC1T 30 يوماً)، ثم 12 000 DA للمفتاح الدائم RC1E.</p>
+          </div>
+          <a href="#" data-wa-link data-wa-text="مرحباً DMS، أرغب في خيار التقسيط الآمن Resto Click PRO (12 000 DA × 2)" target="_blank" rel="noopener" class="btn btn-resto btn-sm" data-ar="استفسر عن التقسيط" data-fr="Demander 2×">استفسر عن التقسيط</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="downloads">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2 style="margin:0 0 10px;font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;position:relative;z-index:1;">Resto Click POS v1.0.4 — Windows x64</h2>
+          <p style="margin:0 auto 20px;max-width:640px;color:rgba(235,244,240,0.85);font-size:0.95rem;position:relative;z-index:1;" data-ar="تجربة مجانية 15 يوماً أو 50 طلباً بدون بطاقة بنكية." data-fr="Essai gratuit 15 jours ou 50 commandes sans carte bancaire.">تجربة مجانية 15 يوماً أو 50 طلباً بدون بطاقة بنكية.</p>
+          <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;position:relative;z-index:1;">
+            <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.4/Resto-Click-POS-Setup-1.0.4.exe" class="btn btn-resto btn-lg">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              Setup .exe (88.61 MB)
+            </a>
+            <button type="button" class="btn btn-lg" style="background:rgba(255,255,255,0.12);color:#fff;border-color:rgba(255,255,255,0.25);" data-copy-sha="7C434D1372968CBE045AA6EF94B920A74F626E7E8E6A961E9C6E77C2DD8DFFD2">
+              <span data-ar="نسخ بصمة SHA-256" data-fr="Copier SHA-256">نسخ بصمة SHA-256</span>
+            </button>
+          </div>
+          <div style="margin-top:14px;font-family:var(--font-mono);font-size:0.7rem;color:rgba(235,244,240,0.68);word-break:break-all;position:relative;z-index:1;">
+            SHA-256: 7C434D1372968CBE045AA6EF94B920A74F626E7E8E6A961E9C6E77C2DD8DFFD2
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="sec-kicker" data-i18n="faq_kicker">الأسئلة الشائعة</div>
+          <h2 class="sec-title" data-ar="إجابات واضحة حول Resto Click POS" data-fr="Questions fréquentes — Resto Click">إجابات واضحة حول Resto Click POS</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-q"><span data-ar="هل تعمل شاشة المطبخ KDS وقائمة QR والنادل بدون إنترنت؟" data-fr="KDS, Menu QR et Serveur fonctionnent-ils sans internet ?">هل تعمل شاشة المطبخ KDS وقائمة QR والنادل بدون إنترنت؟</span><span class="faq-plus">+</span></button>
+            <div class="faq-a" data-ar="نعم، يكفي وجود راوتر Wi-Fi داخلي في المطعم؛ جميع الأجهزة تتصل بالحاسوب الرئيسي مباشرةً بسرعة عالية بدون اشتراك سحابي." data-fr="Oui, un simple routeur Wi-Fi local suffit ; tous les appareils se connectent directement au PC principal.">نعم، يكفي راوتر Wi-Fi داخلي في المطعم بدون إنترنت.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q"><span data-ar="كيف يعمل خيار التقسيط الآمن (12 000 DA × 2)؟" data-fr="Comment fonctionne le paiement 12 000 DA × 2 ?">كيف يعمل خيار التقسيط الآمن (12 000 DA × 2)؟</span><span class="faq-plus">+</span></button>
+            <div class="faq-a" data-ar="تدفع 12 000 DA وتستلم مفتاحاً مؤقتاً RC1T لمدة 30 يوماً؛ وعند سداد 12 000 DA المتبقية تستلم المفتاح الدائم RC1E فوراً دون فقدان أي بيانات." data-fr="12 000 DA donnent une clé RC1T de 30 jours, puis 12 000 DA activent la clé permanente RC1E sans perte de données.">مفتاح RC1T لمدة 30 يوماً ثم المفتاح الدائم RC1E بعد الدفعة الثانية.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q"><span data-ar="هل يخصم المخزون تلقائياً حسب وصفة كل طبق؟" data-fr="Le stock est-il déduit automatiquement par recette ?">هل يخصم المخزون تلقائياً حسب وصفة كل طبق؟</span><span class="faq-plus">+</span></button>
+            <div class="faq-a" data-ar="نعم، تحدّد مكونات كل طبق مرة واحدة، ويخصم النظام الكميات تلقائياً مع كل عملية بيع وينبّهك قبل نفاد المواد." data-fr="Oui, chaque ingrédient est déduit automatiquement à chaque vente avec alertes stock bas et FEFO.">نعم، خصم آلي حسب الوصفة مع تنبيهات النقص.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:none;padding-top:0;">
+        <span>© 2026 DMS Suite — Digital Management Solutions • <a href="index.html" style="color:var(--dms);font-weight:800;" data-ar="العودة للرئيسية" data-fr="Retour accueil">العودة للرئيسية</a></span>
+        <span class="ltr">WhatsApp: <a href="#" data-wa-link data-phone-display>0772566016</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="fab-stack" aria-label="Quick actions">
+    <button type="button" class="fab-btn fab-top" id="backToTop" aria-label="Back to top" title="الأعلى"><svg class="ico" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></svg></button>
+    <a href="#" data-wa-link data-wa-text="مرحباً DMS Suite، أريد الاستفسار عن Resto Click POS v1.0.4" target="_blank" rel="noopener" class="fab-btn fab-wa" aria-label="WhatsApp" title="WhatsApp"><svg class="ico" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></a>
+  </div>
+
+  <div class="lightbox" id="lightbox"><button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">×</button><img id="lightboxImg" src="" alt="Preview" /></div>
+  <div class="toast" id="dmsToast"></div>
+
+  <script src="config.js"></script>
+  <script src="dms-v3.js"></script>
+</body>
+</html>

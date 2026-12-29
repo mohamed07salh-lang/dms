@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DMS Suite — أنظمة الأعمال الجزائرية: Click Cash، Resto Click، StockPro &amp; BF Print PRO</title>
+  <meta name="description" content="DMS Suite — 4 أنظمة مكتبية جزائرية تعمل 100% أوفلاين بتشفير SQLCipher AES-256: Click Cash v2.6.0 للمحلات، Resto Click POS v1.0.4 للمطاعم، StockPro Atelier v5.3.5 للبوتيكات، وBF Print PRO v5.6.1 للمطابع الدوائية والأوفست." />
+  <link rel="canonical" href="https://mohamed07salh-lang.github.io/dms/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="DMS Suite — Digital Management Solutions" />
+  <meta property="og:locale" content="ar_DZ" />
+  <meta property="og:locale:alternate" content="fr_DZ" />
+  <meta property="og:url" content="https://mohamed07salh-lang.github.io/dms/" />
+  <meta property="og:title" content="DMS Suite — 4 أنظمة أعمال احترافية في الجزائر" />
+  <meta property="og:description" content="BF Print PRO v5.6.1 • Click Cash v2.6.0 PRO • Resto Click POS v1.0.4 • StockPro Atelier v5.3.5 — 100% أوفلاين وتشفير AES-256." />
+  <meta property="og:image" content="https://mohamed07salh-lang.github.io/dms/assets/og-preview.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="theme-color" content="#0e3d31" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var p = new URLSearchParams(window.location.search);
+        var th = p.get("theme") || localStorage.getItem("dms_theme");
+        var lg = p.get("lang") || localStorage.getItem("dms_lang");
+        if (th === "dark") document.documentElement.setAttribute("data-theme", "dark");
+        if (lg === "fr") { document.documentElement.lang = "fr"; document.documentElement.dir = "ltr"; }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="dms-v3.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "Organization", "name": "DMS Suite — Digital Management Solutions", "url": "https://mohamed07salh-lang.github.io/dms/", "telephone": "+213772566016", "email": "mdergham64@gmail.com", "areaServed": "DZ" },
+      { "@type": "SoftwareApplication", "name": "BF Print PRO v5.6.1", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication" },
+      { "@type": "SoftwareApplication", "name": "Click Cash v2.6.0 PRO", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication", "offers": { "@type": "Offer", "price": "15000", "priceCurrency": "DZD" } },
+      { "@type": "SoftwareApplication", "name": "Resto Click POS v1.0.4", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication", "offers": { "@type": "Offer", "price": "22000", "priceCurrency": "DZD" } },
+      { "@type": "SoftwareApplication", "name": "StockPro Atelier v5.3.5", "operatingSystem": "Windows 10, Windows 11", "applicationCategory": "BusinessApplication", "offers": { "@type": "Offer", "price": "15000", "priceCurrency": "DZD" } }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ==================== GLASS NAVBAR ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="DMS Suite">
+        <img src="assets/brand-logo.png" alt="DMS Suite" width="40" height="40" />
+        <div>
+          <div class="brand-name">DMS <span>Suite</span></div>
+          <div class="brand-tag" data-i18n="brand_tag">أنظمة الأعمال الجزائرية • 100% أوفلاين</div>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="clickcash.html"><span class="nav-dot" style="background:#059669"></span><span data-i18n="nav_cash">Click Cash</span></a></li>
+        <li><a href="resto.html"><span class="nav-dot" style="background:#d97706"></span><span data-i18n="nav_resto">Resto Click</span></a></li>
+        <li><a href="stockpro.html"><span class="nav-dot" style="background:#c59b3b"></span><span data-i18n="nav_stock">StockPro</span></a></li>
+        <li><a href="bfprint.html"><span class="nav-dot" style="background:#0e3d31"></span><span data-i18n="nav_print">BF Print PRO</span></a></li>
+        <li><a href="#compare" data-ar="المقارنة" data-fr="Comparatif">المقارنة</a></li>
+        <li><a href="#downloads" data-i18n="nav_dl">التحميل</a></li>
+        <li><a href="#faq" data-i18n="nav_faq">الأسئلة</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle theme"></button>
+        <button type="button" class="icon-btn" id="langToggle" aria-label="Switch language">
+          <svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          <span>FR</span>
+        </button>
+        <a href="#downloads" class="btn btn-emerald btn-sm nav-cta-btn" data-i18n="nav_cta">تحميل مجاني</a>
+        <button type="button" class="menu-btn" id="menuBtn" aria-label="Menu">
+          <svg class="ico" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ==================== HERO + 4-PRODUCT SUITE ==================== -->
+    <section class="hero-wrap">
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-pulse"></span>
+            <span data-i18n="hero_eyebrow">صناعة جزائرية 100% • 4 أنظمة احترافية • دعم عبر 58 ولاية</span>
+          </div>
+          <h1 class="hero-h1">
+            <span data-ar="منظومة" data-fr="La suite">منظومة</span> <span class="grad-text">DMS</span> <span data-ar="المتكاملة لإدارة" data-fr="tout-en-un pour">المتكاملة لإدارة</span><br />
+            <span data-ar="محلك، مطعمك، بوتيكك ومطبعتك" data-fr="magasin, resto, boutique &amp; imprimerie">محلك، مطعمك، بوتيكك ومطبعتك</span>
+          </h1>
+          <p class="hero-lead" data-i18n="hero_lead">
+            برمجيات مكتبية فائقة السرعة تعمل 100% أوفلاين بدون اشتراكات شهرية، بتشفير SQLCipher AES-256 وتوافق كامل مع السوق والضرائب الجزائرية (TVA • الطابع • G50 • Yalidine).
+          </p>
+          <div class="hero-cta-row">
+            <a href="#downloads" class="btn btn-emerald btn-lg">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              <span data-i18n="hero_btn_dl">حمّل التطبيقات الآن</span>
+            </a>
+            <a href="bfprint.html" class="btn btn-gold btn-lg">
+              <span data-ar="اكتشف BF Print PRO v5.6.1 ←" data-fr="Découvrir BF Print PRO v5.6.1 →">اكتشف BF Print PRO v5.6.1 ←</span>
+            </a>
+            <a href="#" data-wa-link data-wa-text="مرحباً DMS، أرغب في الاستفسار عن أنظمة DMS" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">
+              <span data-i18n="hero_btn_wa">استشارة عبر واتساب</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 4-PRODUCT SUITE GRID -->
+        <div class="suite-grid">
+          <!-- 1. BF PRINT PRO v5.6.1 (NEW FLAGSHIP) -->
+          <article class="suite-card is-new" style="--card-accent:#e5c165;">
+            <div class="suite-top">
+              <span class="suite-pill" data-i18n="badge_new">جديد v5.6.1</span>
+              <span class="suite-price" data-i18n="price_sur_devis">عرض مؤسسي</span>
+            </div>
+            <div class="suite-shot light-shot" data-zoom>
+              <img src="assets/bfprint-dashboard-ar.png" data-src-ar="assets/bfprint-dashboard-ar.png" data-src-fr="assets/bfprint-dashboard-fr.png" alt="BF Print PRO v5.6.1" loading="eager" />
+            </div>
+            <h2 class="suite-title"><span class="ltr">BF Print PRO <span class="mono" style="font-size:0.78rem;color:#e5c165;">v5.6.1</span></span></h2>
+            <p class="suite-desc" data-i18n="c4_desc">نظام ERP دوائي وأوفست: GMP، شهادة CoC، تتبّع التشغيلات، أرشيف SHA&#8209;256</p>
+            <ul class="suite-list">
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="حاسبة تسعير ذكية ← Devis" data-fr="Calculateur Costing → Devis">حاسبة تسعير ذكية ← Devis</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="تتبّع عكسي (Lot Recall) في ثانية" data-fr="Rappel de lot inversé en 1s">تتبّع عكسي (Lot Recall) في ثانية</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="أرشيف SHA-256 وقفل 10 سنوات" data-fr="Archive SHA-256 verrou 10 ans">أرشيف SHA-256 وقفل 10 سنوات</span></li>
+            </ul>
+            <div class="suite-actions">
+              <a href="bfprint.html" class="btn btn-gold btn-sm" data-i18n="btn_explore">استكشف النظام</a>
+              <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.6.1/BFPrintPro-v5.6.1-Setup.exe" class="btn btn-sm" style="background:rgba(255,255,255,0.12);color:#fff;border-color:rgba(255,255,255,0.2);" title="72.14 MB">
+                <svg class="ico" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 2. CLICK CASH v2.6.0 PRO -->
+          <article class="suite-card" style="--card-accent:#059669;">
+            <div class="suite-top">
+              <span class="suite-pill" data-i18n="badge_flag">الأكثر مبيعاً</span>
+              <span class="suite-price ltr">15 000 DA</span>
+            </div>
+            <div class="suite-shot light-shot" data-zoom>
+              <img src="assets/pos-ar.jpg" data-src-ar="assets/pos-ar.jpg" data-src-fr="assets/pos-fr.jpg" alt="Click Cash v2.6.0 PRO" loading="eager" />
+            </div>
+            <h2 class="suite-title"><span class="ltr">Click Cash <span class="mono" style="font-size:0.78rem;color:var(--cash);">v2.6</span></span></h2>
+            <p class="suite-desc" data-i18n="c1_desc">للمحلات التجارية، السوبرماركت، وتجار الجملة والتجزئة مع دعم الباركود والفوترة الرسمية.</p>
+            <ul class="suite-list">
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="بيع بالباركود وفواتير A4 / 80mm" data-fr="Scan code-barres & A4 / 80mm">بيع بالباركود وفواتير A4 / 80mm</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="تسيير الديون والموردين والأرباح" data-fr="Créances, fournisseurs & marges">تسيير الديون والموردين والأرباح</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="متعدد أجهزة الكاشير عبر LAN" data-fr="Multi-postes LAN sécurisé">متعدد أجهزة الكاشير عبر LAN</span></li>
+            </ul>
+            <div class="suite-actions">
+              <a href="clickcash.html" class="btn btn-cash btn-sm" data-i18n="btn_explore">استكشف النظام</a>
+              <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.6.0/ClickCash-Setup-v2.6.0.exe" class="btn btn-ghost btn-sm" title="50.5 MB">
+                <svg class="ico" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. RESTO CLICK POS v1.0.4 -->
+          <article class="suite-card" style="--card-accent:#d97706;">
+            <div class="suite-top">
+              <span class="suite-pill" data-i18n="badge_resto">المطاعم</span>
+              <span class="suite-price ltr">22 000 DA</span>
+            </div>
+            <div class="suite-shot" data-zoom>
+              <img src="assets/resto-pos-dark-ar.jpg" data-src-ar="assets/resto-pos-dark-ar.jpg" data-src-fr="assets/resto-pos-dark-fr.jpg" alt="Resto Click POS v1.0.4" loading="eager" />
+            </div>
+            <h2 class="suite-title"><span class="ltr">Resto Click <span class="mono" style="font-size:0.78rem;color:var(--resto);">v1.0.4</span></span></h2>
+            <p class="suite-desc" data-i18n="c2_desc">للمطاعم والمقاهي والفاست فود: شاشة مطبخ KDS، طاولات، منيو QR وتوصيل.</p>
+            <ul class="suite-list">
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="8 شاشات متصلة لحظياً (WebSocket)" data-fr="8 écrans temps réel WebSocket">8 شاشات متصلة لحظياً (WebSocket)</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="منيو QR وتتبّع الطلب للزبون" data-fr="Menu QR & suivi commande">منيو QR وتتبّع الطلب للزبون</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="تسيير الطاولات والسائقين والمطبخ" data-fr="Tables, livreurs & cuisine KDS">تسيير الطاولات والسائقين والمطبخ</span></li>
+            </ul>
+            <div class="suite-actions">
+              <a href="resto.html" class="btn btn-resto btn-sm" data-i18n="btn_explore">استكشف النظام</a>
+              <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.4/Resto-Click-POS-Setup-1.0.4.exe" class="btn btn-ghost btn-sm" title="88.61 MB">
+                <svg class="ico" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 4. STOCKPRO ATELIER v5.3.5 -->
+          <article class="suite-card" style="--card-accent:#b48421;">
+            <div class="suite-top">
+              <span class="suite-pill" data-i18n="badge_stock">البوتيكات</span>
+              <span class="suite-price ltr">15 000 DA</span>
+            </div>
+            <div class="suite-shot" data-zoom>
+              <img src="assets/stockpro-pos-dark-ar.jpg" data-src-ar="assets/stockpro-pos-dark-ar.jpg" data-src-fr="assets/stockpro-pos-fr.jpg" alt="StockPro Atelier v5.3.5" loading="eager" />
+            </div>
+            <h2 class="suite-title"><span class="ltr">StockPro Atelier <span class="mono" style="font-size:0.78rem;color:var(--stock);">v5.3.5</span></span></h2>
+            <p class="suite-desc" data-i18n="c3_desc">لمحلات الملابس والأحذية والبوتيكات: مصفوفة المقاسات والألوان وتصدير 58 ولاية.</p>
+            <ul class="suite-list">
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="مصفوفة المقاسات والألوان والباركود" data-fr="Matrice tailles/couleurs & codes">مصفوفة المقاسات والألوان والباركود</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="تصدير Yalidine • ZR Express • Maystro" data-fr="Export Yalidine • ZR • Maystro">تصدير Yalidine • ZR Express • Maystro</span></li>
+              <li><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg><span data-ar="تسيير الصندوق والمناوبات والصلاحيات" data-fr="Caisse, shifts & droits RBAC">تسيير الصندوق والمناوبات والصلاحيات</span></li>
+            </ul>
+            <div class="suite-actions">
+              <a href="stockpro.html" class="btn btn-gold btn-sm" data-i18n="btn_explore">استكشف النظام</a>
+              <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.5/StockPro-Setup-5.3.5.exe" class="btn btn-ghost btn-sm" title="124.89 MB">
+                <svg class="ico" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TRUST METRICS STRIP ==================== -->
+    <div class="metrics-strip">
+      <div class="container metrics-grid">
+        <div class="reveal"><div class="metric-val"><span data-count="58">58</span></div><div class="metric-lbl" data-i18n="m1">ولاية جزائرية — دعم وتثبيت</div></div>
+        <div class="reveal"><div class="metric-val"><span data-count="100">100</span>%</div><div class="metric-lbl" data-i18n="m2">أوفلاين بدون انقطاع إنترنت</div></div>
+        <div class="reveal"><div class="metric-val">0 DA</div><div class="metric-lbl" data-i18n="m3">اشتراك شهري — ملكية كاملة</div></div>
+        <div class="reveal"><div class="metric-val">AES-256</div><div class="metric-lbl" data-i18n="m4">تشفير قواعد البيانات المحلية</div></div>
+      </div>
+    </div>
+
+    <!-- ==================== INTERACTIVE 4-APP STAGE ==================== -->
+    <section class="section" id="showcase">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="sec-kicker" data-i18n="show_kicker">معاينة تفاعلية حقيقية</div>
+          <h2 class="sec-title" data-i18n="show_title">لقطات فعلية من داخل الأنظمة الأربعة</h2>
+          <p class="sec-sub" data-i18n="show_sub">اضغط على أي نظام لمشاهدة واجهته الحقيقية بالعربية والفرنسية والتكبير الكامل.</p>
+        </div>
+
+        <div class="stage-tabs">
+          <button type="button" class="stage-tab active" data-stage="bfprint" style="--tab-color:#0e3d31;">BF Print PRO v5.6.1</button>
+          <button type="button" class="stage-tab" data-stage="clickcash" style="--tab-color:#059669;">Click Cash v2.6.0</button>
+          <button type="button" class="stage-tab" data-stage="resto" style="--tab-color:#d97706;">Resto Click v1.0.4</button>
+          <button type="button" class="stage-tab" data-stage="stockpro" style="--tab-color:#b48421;">StockPro v5.3.5</button>
+        </div>
+
+        <div class="stage-frame reveal">
+          <div class="app-window">
+            <div class="window-bar">
+              <div class="win-dots"><span></span><span></span><span></span></div>
+              <div class="win-title" id="stageWinTitle">BF Print PRO v5.6.1</div>
+              <div style="width:40px"></div>
+            </div>
+            <img id="stageImg" class="window-img" src="assets/bfprint-dashboard-ar.png" alt="DMS App Preview" data-zoom />
+          </div>
+          <div class="stage-info">
+            <h3 id="stageTitle">BF Print PRO v5.6.1</h3>
+            <p id="stageDesc"></p>
+            <div class="stage-chips" id="stageChips"></div>
+            <div style="display:flex;gap:10px;flex-wrap:wrap;">
+              <a id="stageExplore" href="bfprint.html" class="btn btn-emerald btn-sm" data-i18n="btn_explore">استكشف النظام</a>
+              <a id="stageDl" href="#" class="btn btn-ghost btn-sm">
+                <svg class="ico" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+                <span data-i18n="btn_download">تحميل</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SMART ADVISOR ==================== -->
+    <section class="section section-alt" id="advisor">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="sec-kicker" data-i18n="adv_kicker">مستشار الاختيار الذكي</div>
+          <h2 class="sec-title" data-i18n="adv_title">أي نظام DMS يناسب نشاطك؟</h2>
+          <p class="sec-sub" data-i18n="adv_sub">اختر قطاع عملك وسنرشّح لك الحل الأنسب مباشرةً.</p>
+        </div>
+
+        <div class="advisor-grid">
+          <button type="button" class="advisor-btn active" data-adv="print" style="--adv-color:#0e3d31;--adv-bg:rgba(14,61,49,0.08);">
+            <span class="adv-em">🏭</span>
+            <strong data-ar="مطبعة / أوفست / أدوية" data-fr="Imprimerie / Offset / Pharma">مطبعة / أوفست / أدوية</strong>
+            <span data-ar="نشرات دوائية، GMP، فواتير" data-fr="Notices pharma, GMP, G50">نشرات دوائية، GMP، فواتير</span>
+          </button>
+          <button type="button" class="advisor-btn" data-adv="retail" style="--adv-color:#059669;--adv-bg:rgba(5,150,105,0.09);">
+            <span class="adv-em">🛒</span>
+            <strong data-ar="محل / سوبرماركت / جملة" data-fr="Commerce / Supérette / Gros">محل / سوبرماركت / جملة</strong>
+            <span data-ar="باركود، ديون، فواتير سريعة" data-fr="Code-barres, dettes, tickets">باركود، ديون، فواتير سريعة</span>
+          </button>
+          <button type="button" class="advisor-btn" data-adv="resto" style="--adv-color:#d97706;--adv-bg:rgba(217,119,6,0.1);">
+            <span class="adv-em">🍽️</span>
+            <strong data-ar="مطعم / مقهى / فاست فود" data-fr="Restaurant / Café / Fast-Food">مطعم / مقهى / فاست فود</strong>
+            <span data-ar="طاولات، KDS، منيو QR" data-fr="Tables, KDS, Menu QR">طاولات، KDS، منيو QR</span>
+          </button>
+          <button type="button" class="advisor-btn" data-adv="fashion" style="--adv-color:#b48421;--adv-bg:rgba(197,155,59,0.12);">
+            <span class="adv-em">👗</span>
+            <strong data-ar="بوتيك / ألبسة / أحذية" data-fr="Boutique / Mode / Chaussures">بوتيك / ألبسة / أحذية</strong>
+            <span data-ar="مقاسات، ألوان، توصيل 58 ولاية" data-fr="Tailles, couleurs, 58 wilayas">مقاسات، ألوان، توصيل 58 ولاية</span>
+          </button>
+        </div>
+
+        <div class="advisor-result" id="advisorResult"></div>
+      </div>
+    </section>
+
+    <!-- ==================== 4-PRODUCT SUITE COMPARISON TABLE ==================== -->
+    <section class="section" id="compare">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="sec-kicker" data-ar="مقارنة سريعة وشفافة" data-fr="Comparatif transparent">مقارنة سريعة وشفافة</div>
+          <h2 class="sec-title" data-ar="مقارنة بين أنظمة DMS الأربعة" data-fr="Comparez les 4 logiciels DMS">مقارنة بين أنظمة DMS الأربعة</h2>
+          <p class="sec-sub" data-ar="جميع الأنظمة تعمل 100% أوفلاين بدون اشتراكات شهرية وبترخيص مدى الحياة." data-fr="Tous nos logiciels fonctionnent 100% hors-ligne, sans abonnement mensuel.">جميع الأنظمة تعمل 100% أوفلاين بدون اشتراكات شهرية وبترخيص مدى الحياة.</p>
+        </div>
+
+        <div class="compare-wrap reveal">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th data-ar="الميزة / القطاع" data-fr="Critère">الميزة / القطاع</th>
+                <th class="is-flagship">BF Print PRO <span class="col-ver">v5.6.1 • Pharma/Offset</span></th>
+                <th>Click Cash <span class="col-ver">v2.6.0 • Commerce</span></th>
+                <th>Resto Click <span class="col-ver">v1.0.4 • Resto/Café</span></th>
+                <th>StockPro <span class="col-ver">v5.3.5 • Boutique</span></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-ar="النشاط المستهدف" data-fr="Secteur cible">النشاط المستهدف</td>
+                <td class="is-flagship-col" data-ar="مطابع الأدوية والأوفست" data-fr="Imprimeries pharma & offset">مطابع الأدوية والأوفست</td>
+                <td data-ar="محلات، سوبرماركت، جملة" data-fr="Supérettes & grossistes">محلات، سوبرماركت، جملة</td>
+                <td data-ar="مطاعم، مقاهي، فاست فود" data-fr="Restaurants & cafés">مطاعم، مقاهي، فاست فود</td>
+                <td data-ar="ملابس، أحذية، بوتيكات" data-fr="Mode & chaussures">ملابس، أحذية، بوتيكات</td>
+              </tr>
+              <tr>
+                <td data-ar="عمل 100% أوفلاين + LAN" data-fr="100% hors-ligne + LAN">عمل 100% أوفلاين + LAN</td>
+                <td class="is-flagship-col chk-yes">✓ <span data-ar="نعم + QR مؤقت" data-fr="Oui + QR unique">نعم + QR مؤقت</span></td>
+                <td class="chk-yes">✓ LAN</td>
+                <td class="chk-yes">✓ WebSocket LAN</td>
+                <td class="chk-yes">✓ LAN / .spsync</td>
+              </tr>
+              <tr>
+                <td data-ar="ثنائي اللغة (AR / FR)" data-fr="Bilingue AR / FR">ثنائي اللغة (AR / FR)</td>
+                <td class="is-flagship-col chk-yes">✓ <span data-ar="واجهة + CoC + PDF" data-fr="UI + CoC + PDF">واجهة + CoC + PDF</span></td>
+                <td class="chk-yes">✓ <span data-ar="واجهة + فواتير" data-fr="UI + factures">واجهة + فواتير</span></td>
+                <td class="chk-yes">✓ <span data-ar="واجهة + منيو QR" data-fr="UI + Menu QR">واجهة + منيو QR</span></td>
+                <td class="chk-yes">✓ <span data-ar="واجهة + ملصقات" data-fr="UI + étiquettes">واجهة + ملصقات</span></td>
+              </tr>
+              <tr>
+                <td data-ar="مزايا تخصصية" data-fr="Spécialités">مزايا تخصصية</td>
+                <td class="is-flagship-col" data-ar="GMP، Costing، Lot Recall، G50" data-fr="GMP, Costing, Recall, G50">GMP، Costing، Lot Recall، G50</td>
+                <td data-ar="باركود، ديون، 80mm/A4" data-fr="Code-barres, dettes, 80mm">باركود، ديون، 80mm/A4</td>
+                <td data-ar="مطبخ KDS، طاولات، QR" data-fr="KDS, tables, Menu QR">مطبخ KDS، طاولات، QR</td>
+                <td data-ar="مقاسات/ألوان، Yalidine 58W" data-fr="Tailles/couleurs, Yalidine">مقاسات/ألوان، Yalidine 58W</td>
+              </tr>
+              <tr>
+                <td data-ar="التشفير والأمان" data-fr="Chiffrement & sécurité">التشفير والأمان</td>
+                <td class="is-flagship-col"><span class="ltr mono">AES-256 • PBKDF2 310k</span></td>
+                <td><span class="ltr mono">AES-256 • Local</span></td>
+                <td><span class="ltr mono">Ed25519 • DPAPI</span></td>
+                <td><span class="ltr mono">AES-256 • ECDSA</span></td>
+              </tr>
+              <tr>
+                <td data-ar="السعر (لمرة واحدة)" data-fr="Licence à vie">السعر (لمرة واحدة)</td>
+                <td class="is-flagship-col" style="color:var(--dms);font-weight:900;" data-ar="عرض مؤسسي خاص" data-fr="Sur devis">عرض مؤسسي خاص</td>
+                <td style="font-weight:900;color:#059669;"><span class="ltr mono">15 000 DA</span></td>
+                <td style="font-weight:900;color:#d97706;"><span class="ltr mono">22 000 DA</span></td>
+                <td style="font-weight:900;color:#b48421;"><span class="ltr mono">15 000 DA</span></td>
+              </tr>
+              <tr>
+                <td data-ar="التفاصيل" data-fr="Action">التفاصيل</td>
+                <td class="is-flagship-col"><a href="bfprint.html" class="btn btn-emerald btn-sm" data-ar="صفحة المنتج" data-fr="Fiche produit">صفحة المنتج</a></td>
+                <td><a href="clickcash.html" class="btn btn-cash btn-sm" data-ar="صفحة المنتج" data-fr="Fiche produit">صفحة المنتج</a></td>
+                <td><a href="resto.html" class="btn btn-resto btn-sm" data-ar="صفحة المنتج" data-fr="Fiche produit">صفحة المنتج</a></td>
+                <td><a href="stockpro.html" class="btn btn-gold btn-sm" data-ar="صفحة المنتج" data-fr="Fiche produit">صفحة المنتج</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== BENTO CRAFTSMANSHIP ==================== -->
+    <section class="section" id="why-dms">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="sec-kicker" data-i18n="why_kicker">هندسة بدون تنازلات</div>
+          <h2 class="sec-title" data-i18n="why_title">لماذا تختار أكثر من مئة مؤسسة أنظمة DMS؟</h2>
+          <p class="sec-sub" data-i18n="why_sub">بُنيت كل شاشة لسرعة العمل اليومي في السوق الجزائري الحقيقي.</p>
+        </div>
+
+        <div class="bento-grid">
+          <div class="bento-card dark-card span-2 reveal">
+            <div class="bento-ico"><svg class="ico" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+            <h3 data-ar="تشفير بنكي SQLCipher AES-256 + Windows DPAPI + نسخ محمول .bfbak" data-fr="Chiffrement SQLCipher AES-256 + Windows DPAPI + backup .bfbak">تشفير بنكي SQLCipher AES-256 + Windows DPAPI + نسخ محمول .bfbak</h3>
+            <p data-ar="بياناتك المالية وملفات عملائك لا تغادر حاسوبك أبداً. قواعد بيانات مشفّرة محلياً مع سلسلة تدقيق SHA-256، اختبار استعادة آلي (Restore Drill)، وحماية من العبث أو فقدان البيانات." data-fr="Vos données restent 100% locales et chiffrées. Chaîne d’audit SHA-256, test de restauration automatisé (Restore Drill) et sauvegarde externe USB/Drive.">بياناتك المالية وملفات عملائك لا تغادر حاسوبك أبداً. قواعد بيانات مشفّرة محلياً مع سلسلة تدقيق SHA-256، اختبار استعادة آلي (Restore Drill)، وحماية من العبث أو فقدان البيانات.</p>
+          </div>
+          <div class="bento-card reveal">
+            <div class="bento-ico"><svg class="ico" viewBox="0 0 24 24"><path d="M1 1l22 22M16.72 11.06A10.94 10.94 0 0 1 19 12.55M5 12.55a10.94 10.94 0 0 1 5.17-2.39M10.71 5.05A16 16 0 0 1 22.58 9M1.42 9a15.91 15.91 0 0 1 4.7-2.88M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/></svg></div>
+            <h3 data-ar="100% أوفلاين • صفر انقطاع" data-fr="100% Hors-ligne • Zéro panne">100% أوفلاين • صفر انقطاع</h3>
+            <p data-ar="استمرار العمل الكامل حتى لو انقطعت الإنترنت أياماً، مع مزامنة محلية فورية عبر Wi-Fi الورشة أو المحل." data-fr="Travail garanti sans connexion internet, avec synchronisation locale Wi-Fi ultra-rapide entre postes.">استمرار العمل الكامل حتى لو انقطعت الإنترنت أياماً، مع مزامنة محلية فورية عبر Wi-Fi الورشة أو المحل.</p>
+          </div>
+          <div class="bento-card reveal">
+            <div class="bento-ico"><svg class="ico" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg></div>
+            <h3 data-ar="عربي RTL وفرنسي LTR بضغطة زر" data-fr="Arabe RTL & Français LTR instantané">عربي RTL وفرنسي LTR بضغطة زر</h3>
+            <p data-ar="الواجهة والفواتير وشهادات المطابقة CoC وملفات PDF تطبع بالعربية أو الفرنسية بأرقام واضحة ومضبوطة BiDi." data-fr="Interface, factures, CoC et PDFs bilingues avec rendu BiDi irréprochable et montants en toutes lettres.">الواجهة والفواتير وشهادات المطابقة CoC وملفات PDF تطبع بالعربية أو الفرنسية بأرقام واضحة ومضبوطة BiDi.</p>
+          </div>
+          <div class="bento-card span-2 reveal">
+            <div class="bento-ico"><svg class="ico" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><path d="m9 15 2 2 4-4"/></svg></div>
+            <h3 data-ar="مصمّم خصيصاً للقوانين والسوق الجزائري" data-fr="Conçu pour la fiscalité & le marché algérien">مصمّم خصيصاً للقوانين والسوق الجزائري</h3>
+            <p data-ar="TVA، الطابع الجبائي (شرائح LF 2025)، ملخص G50 الشهري، دمج وصولات BL في فاتورة شهرية، الإشعارات الدائنة (Avoir)، طابعات 80mm/A4، قارئات الباركود، وتصدير Yalidine / ZR Express / Maystro." data-fr="TVA, Droit de Timbre (barème LF 2025), récap G50, regroupement BL, Avoir/Annuler & Remplacer, Xprinter/Epson 80mm, A4 éco-encre et export Yalidine / ZR / Maystro.">TVA، الطابع الجبائي (شرائح LF 2025)، ملخص G50 الشهري، دمج وصولات BL في فاتورة شهرية، الإشعارات الدائنة (Avoir)، طابعات 80mm/A4، قارئات الباركود، وتصدير Yalidine / ZR Express / Maystro.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE COSTING DEMO (BF PRINT) ==================== -->
+    <section class="section section-alt" id="bfprint-calc">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="sec-kicker" data-i18n="calc_kicker">تجربة حية — BF Print PRO v5.6.1</div>
+          <h2 class="sec-title" data-i18n="calc_title">حاسبة تسعير النشرات الدوائية والأوفست</h2>
+          <p class="sec-sub" data-i18n="calc_sub">جرّب معادلة الضبط الثابت (Calage Heidelberg) ونسبة التشغيل لحساب السعر والربح الحقيقي قبل إصدار الـ Devis.</p>
+        </div>
+
+        <div class="calc-box reveal">
+          <div class="calc-grid">
+            <div class="calc-field">
+              <label data-ar="الكمية المطلوبة (نشرة)" data-fr="Quantité notices">الكمية المطلوبة (نشرة)</label>
+              <input id="cQty" type="number" value="500000" min="1000" step="1000" />
+            </div>
+            <div class="calc-field">
+              <label data-ar="عدد النشرات في الورقة (Poses)" data-fr="Poses par feuille">عدد النشرات في الورقة (Poses)</label>
+              <input id="cPoses" type="number" value="32" min="1" max="120" />
+            </div>
+            <div class="calc-field">
+              <label data-ar="تكلفة الورقة الواحدة (DA)" data-fr="Coût feuille papier (DA)">تكلفة الورقة الواحدة (DA)</label>
+              <input id="cPaper" type="number" value="8.1" min="0.5" step="0.1" />
+            </div>
+            <div class="calc-field">
+              <label data-ar="الألوان / الأوجه" data-fr="Passes impression">الألوان / الأوجه</label>
+              <select id="cMode">
+                <option value="1">1/0</option>
+                <option value="2" selected>1/1</option>
+                <option value="2">2/0</option>
+                <option value="4">2/2</option>
+              </select>
+            </div>
+            <div class="calc-field">
+              <label data-ar="أوراق الضبط الثابتة (Calage)" data-fr="Calage fixe (feuilles)">أوراق الضبط الثابتة (Calage)</label>
+              <input id="cSetup" type="number" value="200" min="0" step="50" />
+            </div>
+            <div class="calc-field">
+              <label data-ar="هامش الربح المستهدف (%)" data-fr="Marge cible (%)">هامش الربح المستهدف (%)</label>
+              <input id="cMargin" type="number" value="30" min="5" max="80" />
+            </div>
+          </div>
+
+          <div class="calc-output">
+            <div>
+              <div style="font-size:0.78rem;color:rgba(235,244,240,0.8);font-weight:700;" data-ar="السعر المقترح للوحدة (HT)" data-fr="Prix unitaire suggéré (HT)">السعر المقترح للوحدة (HT)</div>
+              <div class="calc-hero-price ltr" id="rUnit">0.4955 DA</div>
+              <div style="font-size:0.8rem;color:rgba(235,244,240,0.85);margin-top:4px;"><span data-ar="الأوراق المخططة:" data-fr="Feuilles planifiées :">الأوراق المخططة:</span> <strong id="rSheets" class="ltr">16 060</strong> <span id="rSheetsUnit">ورقة</span></div>
+              <div class="calc-rows" style="margin-top:12px;">
+                <div class="calc-row"><span data-ar="الورق" data-fr="Papier">الورق</span><strong id="rPaper" class="ltr">—</strong></div>
+                <div class="calc-row"><span data-ar="الأحبار + البلاكات" data-fr="Encres + Plaques">الأحبار + البلاكات</span><strong id="rInk" class="ltr">—</strong></div>
+                <div class="calc-row"><span data-ar="التشغيل والقص" data-fr="Atelier & Coupe">التشغيل والقص</span><strong id="rLabor" class="ltr">—</strong></div>
+                <div class="calc-row"><span data-ar="إجمالي التكلفة" data-fr="Total coût">إجمالي التكلفة</span><strong id="rCost" class="ltr">—</strong></div>
+                <div class="calc-row"><span data-ar="الإجمالي HT" data-fr="Total HT">الإجمالي HT</span><strong id="rHt" class="ltr">—</strong></div>
+                <div class="calc-row" style="color:#e5c165;"><span style="color:#e5c165;font-weight:800;" data-ar="الإجمالي TTC (19%)" data-fr="Total TTC (19%)">الإجمالي TTC (19%)</span><strong id="rTtc" class="ltr">—</strong></div>
+                <div class="calc-row"><span data-ar="صافي الربح المتوقع" data-fr="Bénéfice projeté">صافي الربح المتوقع</span><strong id="rProfit" class="ltr" style="color:#6ee7b7;">—</strong></div>
+              </div>
+            </div>
+            <a id="calcWaBtn" href="#" target="_blank" rel="noopener" class="btn btn-gold" style="width:100%;" data-ar="اطلب النسخة الكاملة عبر واتساب" data-fr="Demander la version complète (WhatsApp)">اطلب النسخة الكاملة عبر واتساب</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== UNIFIED DOWNLOAD VAULT ==================== -->
+    <section class="section" id="downloads">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="sec-kicker" data-i18n="dl_kicker">مركز التحميل الرسمي</div>
+          <h2 class="sec-title" data-i18n="dl_title">حمّل أحدث الإصدارات الرسمية (Windows 10/11)</h2>
+          <p class="sec-sub" data-i18n="dl_sub">جميع الملفات مستضافة مباشرة على GitHub Releases مع بصمة SHA-256 للتحقق الأمني.</p>
+        </div>
+
+        <div class="dl-grid">
+          <!-- BF Print PRO -->
+          <div class="dl-card reveal" style="--dl-color:#0e3d31;">
+            <strong style="font-size:1.05rem;">BF Print PRO</strong>
+            <div class="dl-meta"><span>v5.6.1</span><span>72.14 MB • x64</span></div>
+            <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/bfprint-v5.6.1/BFPrintPro-v5.6.1-Setup.exe" class="btn btn-emerald btn-sm">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              <span data-ar="تحميل Setup .exe" data-fr="Télécharger .exe">تحميل Setup .exe</span>
+            </a>
+            <button type="button" class="sha-pill" data-copy-sha="2DA50CCF3EE30257C404E56FEE5B9C6F04650EAFB158388D92EFBBB5874AE879">
+              <span>SHA-256</span><span>2DA50CCF3E…AE879</span>
+            </button>
+            <a href="bfprint.html" style="font-size:0.78rem;font-weight:800;color:var(--dms);" data-ar="عرض صفحة المنتج ←" data-fr="Voir la fiche produit →">عرض صفحة المنتج ←</a>
+          </div>
+
+          <!-- Click Cash -->
+          <div class="dl-card reveal" style="--dl-color:#059669;">
+            <strong style="font-size:1.05rem;">Click Cash PRO</strong>
+            <div class="dl-meta"><span>v2.6.0</span><span>50.5 MB • x64</span></div>
+            <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.6.0/ClickCash-Setup-v2.6.0.exe" class="btn btn-cash btn-sm">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              <span data-ar="تحميل Setup .exe" data-fr="Télécharger .exe">تحميل Setup .exe</span>
+            </a>
+            <button type="button" class="sha-pill" data-copy-sha="5F255FB4D8BE81B1875D8E53CA279CDFCE20721F1B81B14F7F49D61C5F273D0B">
+              <span>SHA-256</span><span>5F255FB4D8…73D0B</span>
+            </button>
+            <a href="clickcash.html" style="font-size:0.78rem;font-weight:800;color:#059669;" data-ar="عرض صفحة المنتج ←" data-fr="Voir la fiche produit →">عرض صفحة المنتج ←</a>
+            <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/v2.6.0/ClickCash-v2.6.0-Portable.zip" style="font-size:0.75rem;font-weight:700;color:var(--muted);" data-ar="أو Portable ZIP (70.6 MB)" data-fr="ou Portable ZIP (70.6 MB)">أو Portable ZIP (70.6 MB)</a>
+          </div>
+
+          <!-- Resto Click -->
+          <div class="dl-card reveal" style="--dl-color:#d97706;">
+            <strong style="font-size:1.05rem;">Resto Click POS</strong>
+            <div class="dl-meta"><span>v1.0.4</span><span>88.61 MB • x64</span></div>
+            <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/resto-v1.0.4/Resto-Click-POS-Setup-1.0.4.exe" class="btn btn-resto btn-sm">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              <span data-ar="تحميل Setup .exe" data-fr="Télécharger .exe">تحميل Setup .exe</span>
+            </a>
+            <button type="button" class="sha-pill" data-copy-sha="7C434D1372968CBE045AA6EF94B920A74F626E7E8E6A961E9C6E77C2DD8DFFD2">
+              <span>SHA-256</span><span>7C434D1372…DFFD2</span>
+            </button>
+            <a href="resto.html" style="font-size:0.78rem;font-weight:800;color:#d97706;" data-ar="عرض صفحة المنتج ←" data-fr="Voir la fiche produit →">عرض صفحة المنتج ←</a>
+          </div>
+
+          <!-- StockPro -->
+          <div class="dl-card reveal" style="--dl-color:#b48421;">
+            <strong style="font-size:1.05rem;">StockPro Atelier</strong>
+            <div class="dl-meta"><span>v5.3.5</span><span>124.89 MB • x64</span></div>
+            <a href="https://github.com/mohamed07salh-lang/dms-clickcash/releases/download/stockpro-v5.3.5/StockPro-Setup-5.3.5.exe" class="btn btn-gold btn-sm">
+              <svg class="ico" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+              <span data-ar="تحميل Setup .exe" data-fr="Télécharger .exe">تحميل Setup .exe</span>
+            </a>
+            <button type="button" class="sha-pill" data-copy-sha="69B8BFBB35262DCBB68889B517DD028A4648A53B3DBFCB540E14D03C28249706">
+              <span>SHA-256</span><span>69B8BFBB35…49706</span>
+            </button>
+            <a href="stockpro.html" style="font-size:0.78rem;font-weight:800;color:#b48421;" data-ar="عرض صفحة المنتج ←" data-fr="Voir la fiche produit →">عرض صفحة المنتج ←</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FAQ ==================== -->
+    <section class="section section-alt" id="faq">
+      <div class="container">
+        <div class="sec-head reveal">
+          <div class="sec-kicker" data-i18n="faq_kicker">الأسئلة الشائعة</div>
+          <h2 class="sec-title" data-i18n="faq_title">كل ما تحتاج معرفته قبل التثبيت</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-q"><span data-ar="هل تعمل برامج DMS بدون إنترنت؟" data-fr="Les logiciels DMS fonctionnent-ils sans internet ?">هل تعمل برامج DMS بدون إنترنت؟</span><span class="faq-plus">+</span></button>
+            <div class="faq-a" data-ar="نعم، جميع الأنظمة الأربعة (Click Cash، Resto Click، StockPro، وBF Print PRO) تعمل 100% أوفلاين على حاسوبك المحلي بدون انقطاع، وتدعم ربط الأجهزة الأخرى داخل نفس شبكة Wi-Fi." data-fr="Oui, les 4 logiciels fonctionnent 100% hors-ligne en local et supportent le multi-postes sur votre réseau Wi-Fi interne.">نعم، جميع الأنظمة الأربعة تعمل 100% أوفلاين على حاسوبك المحلي.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q"><span data-ar="هل يوجد اشتراك شهري؟" data-fr="Y a-t-il un abonnement mensuel ?">هل يوجد اشتراك شهري؟</span><span class="faq-plus">+</span></button>
+            <div class="faq-a" data-ar="لا! الدفع لمرة واحدة فقط لترخيص مدى الحياة (Click Cash: 15 000 DA، StockPro: 15 000 DA، Resto Click: 22 000 DA، BF Print PRO: عرض مؤسسي خاص حسب احتياج المطبعة)." data-fr="Non ! Paiement unique pour une licence à vie (Click Cash 15 000 DA, StockPro 15 000 DA, Resto Click 22 000 DA, BF Print PRO sur devis).">لا! الدفع لمرة واحدة فقط لترخيص مدى الحياة.</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q"><span data-ar="هل تدعم التطبيقات اللغتين العربية والفرنسية؟" data-fr="Les logiciels sont-ils bilingues arabe / français ?">هل تدعم التطبيقات اللغتين العربية والفرنسية؟</span><span class="faq-plus">+</span></button>
+            <div class="faq-a" data-ar="نعم، يمكنك التبديل الفوري بين العربية (RTL) والفرنسية (LTR) في الواجهة وفي الفواتير وشهادات المطابقة CoC وملفات PDF." data-fr="Oui, bascule instantanée entre Arabe (RTL) et Français (LTR) dans l’interface, les factures et les PDFs.">نعم، التبديل فوري بين العربية (RTL) والفرنسية (LTR).</div>
+          </div>
+          <div class="faq-item">
+            <button type="button" class="faq-q"><span data-ar="كيف يتم حماية البيانات والنسخ الاحتياطي؟" data-fr="Comment mes données sont-elles protégées ?">كيف يتم حماية البيانات والنسخ الاحتياطي؟</span><span class="faq-plus">+</span></button>
+            <div class="faq-a" data-ar="قواعد البيانات مشفّرة بـ SQLCipher AES-256، مع نسخ احتياطي يومي آلي إلى USB أو Google Drive/OneDrive، وبصمات SHA-256، وميزة Restore Drill للتأكد من سلامة النسخ." data-fr="Base chiffrée SQLCipher AES-256, sauvegarde quotidienne auto vers USB / Drive, empreintes SHA-256 et Restore Drill intégré.">قواعد البيانات مشفّرة بـ SQLCipher AES-256 مع نسخ احتياطي يومي آلي.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CTA BAND ==================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="cta-band reveal">
+          <h2 style="margin:0 0 10px;font-size:clamp(1.6rem,3vw,2.3rem);font-weight:900;position:relative;z-index:1;" data-i18n="cta_title">جاهز لنقل مؤسستك إلى العمل الاحترافي؟</h2>
+          <p style="margin:0 auto 24px;max-width:640px;color:rgba(235,244,240,0.85);font-size:0.98rem;position:relative;z-index:1;" data-i18n="cta_sub">فريق DMS يرافقك في التثبيت والتدريب عبر الـ 58 ولاية — هاتفياً، عن بُعد، أو حضورياً.</p>
+          <div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap;position:relative;z-index:1;">
+            <a href="#" data-wa-link data-wa-text="مرحباً DMS، أرغب في تثبيت وتفعيل أحد برامج DMS" target="_blank" rel="noopener" class="btn btn-wa btn-lg">WhatsApp • <span class="ltr" data-phone-display>0772566016</span></a>
+            <a href="#" data-tel-link class="btn btn-gold btn-lg"><span data-ar="اتصل بنا مباشرة" data-fr="Appeler maintenant">اتصل بنا مباشرة</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div style="display:flex;align-items:center;gap:10px;margin-bottom:10px;">
+            <img src="assets/brand-logo.png" alt="DMS" width="36" height="36" style="border-radius:10px;" />
+            <strong style="font-size:1.05rem;color:var(--ink);">DMS Suite</strong>
+          </div>
+          <p style="margin:0;" data-i18n="footer_desc">شركة جزائرية متخصصة في تطوير أنظمة نقاط البيع والـ ERP المكتبية السريعة والمشفّرة التي تعمل 100% أوفلاين.</p>
+        </div>
+        <div>
+          <h4 data-ar="الأنظمة" data-fr="Logiciels">الأنظمة</h4>
+          <ul>
+            <li><a href="clickcash.html">Click Cash v2.6.0 PRO</a></li>
+            <li><a href="resto.html">Resto Click POS v1.0.4</a></li>
+            <li><a href="stockpro.html">StockPro Atelier v5.3.5</a></li>
+            <li><a href="bfprint.html">BF Print PRO v5.6.1</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-ar="روابط سريعة" data-fr="Liens rapides">روابط سريعة</h4>
+          <ul>
+            <li><a href="#showcase" data-ar="معاينة الواجهات" data-fr="Captures">معاينة الواجهات</a></li>
+            <li><a href="#bfprint-calc" data-ar="حاسبة التسعير" data-fr="Calculateur devis">حاسبة التسعير</a></li>
+            <li><a href="#downloads" data-ar="مركز التحميل" data-fr="Téléchargements">مركز التحميل</a></li>
+            <li><a href="#faq" data-ar="الأسئلة الشائعة" data-fr="FAQ">الأسئلة الشائعة</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 data-ar="التواصل" data-fr="Contact">التواصل</h4>
+          <ul>
+            <li><a href="#" data-tel-link class="ltr" data-phone-display>0772566016</a></li>
+            <li><a href="#" data-email-link class="ltr">mdergham64@gmail.com</a></li>
+            <li>
+              <a href="#" data-fb-link target="_blank" rel="noopener">Facebook</a> •
+              <a href="#" data-ig-link target="_blank" rel="noopener">Instagram</a> •
+              <a href="#" data-tg-link target="_blank" rel="noopener">Telegram</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 DMS Suite — Digital Management Solutions • <span data-ar="الجزائر — 58 ولاية" data-fr="Algérie — 58 wilayas">الجزائر — 58 ولاية</span></span>
+        <span class="ltr mono">AES-256 • SHA-256 • 100% Offline</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="fab-stack" aria-label="Quick actions">
+    <button type="button" class="fab-btn fab-top" id="backToTop" aria-label="Back to top" title="الأعلى">
+      <svg class="ico" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></svg>
+    </button>
+    <a href="#" data-wa-link data-wa-text="مرحباً DMS، أرغب في الاستفسار عن أنظمة DMS" target="_blank" rel="noopener" class="fab-btn fab-wa" aria-label="WhatsApp" title="WhatsApp">
+      <svg class="ico" viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    </a>
+  </div>
+
+  <div class="lightbox" id="lightbox"><button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">×</button><img id="lightboxImg" src="" alt="Preview" /></div>
+  <div class="toast" id="dmsToast"></div>
+
+  <script src="config.js"></script>
+  <script src="dms-v3.js"></script>
+</body>
+</html>
